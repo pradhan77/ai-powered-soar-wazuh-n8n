@@ -1,0 +1,11 @@
+n8n_data/
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.tgz
+*.tar.gz
+*.pem
+*.key
+__pycache__/
+.pytest_cache/
